@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <!--
+    README banner — same color story as the icon, but with the wordmark.
+  -->
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a0f33"/>
+      <stop offset="100%" stop-color="#2b1b4a"/>
+    </linearGradient>
+    <linearGradient id="aA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="aB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="400" fill="url(#bg2)"/>
+
+  <!-- Left side: icon, scaled up -->
+  <g transform="translate(60 100) scale(1.6)">
+    <rect x="0" y="0" width="120" height="120" rx="24" ry="24" fill="#1a0f33" stroke="#4a1d6e" stroke-width="2"/>
+    <path d="M 24 34 L 56 34 L 72 52 L 56 70 L 24 70 L 40 52 Z" fill="url(#aA)"/>
+    <path d="M 48 54 L 88 54 L 104 74 L 88 94 L 48 94 L 64 74 Z" fill="url(#aB)"/>
+    <circle cx="68" cy="62" r="3" fill="#ffffff" opacity="0.85"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="320" y="195" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="84" font-weight="800" fill="#ffffff" letter-spacing="-2">
+    Smart Transform
+  </text>
+  <text x="320" y="245" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" font-weight="400" fill="#9ca3af">
+    One shortcut. Detects what you selected. Transforms it.
+  </text>
+
+  <!-- Decorative tag chips -->
+  <g font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="20" fill="#5eead4">
+    <text x="320" y="305">JWT</text>
+    <text x="380" y="305">·</text>
+    <text x="395" y="305">JSON</text>
+    <text x="465" y="305">·</text>
+    <text x="480" y="305">base64</text>
+    <text x="575" y="305">·</text>
+    <text x="590" y="305">timestamp</text>
+    <text x="730" y="305">·</text>
+    <text x="745" y="305">hash</text>
+    <text x="810" y="305">·</text>
+    <text x="825" y="305">color</text>
+    <text x="900" y="305">·</text>
+    <text x="915" y="305">case</text>
+    <text x="985" y="305">·</text>
+    <text x="1000" y="305">uuid</text>
+  </g>
+</svg>

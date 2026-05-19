@@ -1,0 +1,111 @@
+{
+  "name": "smart-transform",
+  "displayName": "Smart Transform",
+  "description": "One shortcut. Detects what your selection is (JSON, JWT, base64, URL-encoded, timestamp, UUID, hex color, case) and offers the right transformations — instantly. No more jwt.io tabs.",
+  "version": "0.1.0",
+  "publisher": "JohnPires",
+  "icon": "images/logo.png",
+  "engines": {
+    "vscode": "^1.92.0"
+  },
+  "categories": [
+    "Other",
+    "Formatters",
+    "Snippets"
+  ],
+  "keywords": [
+    "transform",
+    "convert",
+    "encode",
+    "decode",
+    "base64",
+    "jwt",
+    "json",
+    "timestamp",
+    "url",
+    "case",
+    "hash",
+    "color",
+    "uuid",
+    "productivity"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "smartTransform.run",
+        "title": "Smart Transform: Transform Selection"
+      },
+      {
+        "command": "smartTransform.replaceInPlace",
+        "title": "Smart Transform: Transform Selection (replace in place)"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "smartTransform.run",
+        "key": "ctrl+shift+.",
+        "mac": "cmd+shift+.",
+        "when": "editorTextFocus"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "smartTransform.run",
+          "group": "1_modification@99",
+          "when": "editorHasSelection"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Smart Transform",
+      "properties": {
+        "smartTransform.defaultAction": {
+          "type": "string",
+          "enum": [
+            "replaceInPlace",
+            "openNewDocument",
+            "copyToClipboard"
+          ],
+          "default": "replaceInPlace",
+          "description": "What to do with the result after a transformation runs."
+        },
+        "smartTransform.showAllTransformations": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show every transformation in the picker, not just the ones detected as relevant for the selection."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "vscode-test"
+  },
+  "bugs": {
+    "url": "https://github.com/johnpires/smart-transform/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/johnpires/smart-transform"
+  },
+  "author": "John Pires",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/vscode": "^1.92.0",
+    "@types/mocha": "^10.0.7",
+    "@types/node": "20.x",
+    "@typescript-eslint/eslint-plugin": "^7.14.1",
+    "@typescript-eslint/parser": "^7.11.0",
+    "eslint": "^8.57.0",
+    "typescript": "^5.4.5",
+    "@vscode/test-cli": "^0.0.9",
+    "@vscode/test-electron": "^2.4.0"
+  }
+}
